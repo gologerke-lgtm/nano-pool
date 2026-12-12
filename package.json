@@ -1,0 +1,12 @@
+{
+  "name": "nano-pool",
+  "version": "1.0.0",
+  "description": "Zero-dependency pool implementation in pure Node.js",
+  "main": "pool.js",
+  "scripts": {
+    "test": "node pool.test.js"
+  },
+  "keywords": ["nodejs", "zero-dependency", "pool"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
